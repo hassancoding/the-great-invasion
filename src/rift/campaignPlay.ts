@@ -1,2 +1,2 @@
-/** Riftlands play loop + retention systems — see repo history for full source if truncated. */
+/** Re-export for compatibility. */
 export { startRiftlands } from "./campaignRun";
